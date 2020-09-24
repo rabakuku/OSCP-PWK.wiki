@@ -16,15 +16,15 @@ One common way to gain a shell is actually not really a vulnerability, but a fea
 ### Rename it
 We can rename our shell and upload it as shell.php.jpg. It passed the filter and the file is executed as php.
 
-* **php **phtml, .php, .php3, .php4, .php5, and .inc
+* **php** phtml, .php, .php3, .php4, .php5, and .inc
 
-* **asp **asp, .aspx
+* **asp** asp, .aspx
 
-* **perl **.pl, .pm, .cgi, .lib
+* **perl** .pl, .pm, .cgi, .lib
 
-* **jsp **.jsp, .jspx, .jsw, .jsv, and .jspf
+* **jsp** .jsp, .jspx, .jsw, .jsv, and .jspf
 
-* **Coldfusion **.cfm, .cfml, .cfc, .dbm
+* **Coldfusion** .cfm, .cfml, .cfc, .dbm
 
 ### GIF89a;
 If they check the content. Basically you just add the text "GIF89a;" before you shell-code. So it would look something like this:
