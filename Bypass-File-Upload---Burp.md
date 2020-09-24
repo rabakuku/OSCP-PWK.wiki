@@ -89,3 +89,5 @@ In such cases we can use **shell.php.jpg, shell.php:.jpg, shell.php;.jpg** somet
 
 **Invalid Extension Bypass**
 Here is another server side exploit, sometimes when we use extensions like .test which is not recognized by the operating system, then the first extension is used, so we can try uploading **shell.php.test**.
+
+Credits: http://www.securityidiots.com/Web-Pentest/hacking-website-by-shell-uploading.html
