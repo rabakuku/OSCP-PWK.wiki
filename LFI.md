@@ -1,3 +1,4 @@
+Credits: https://chryzsh.gitbooks.io/pentestbook/content/local_file_inclusion.html
 ## Local File Inclusion (LFI)
 
 Local file inclusion means unauthorized access to files on the system. This vulnerability lets the attacker gain access to sensitive files on the server, and it might also lead to gaining a shell.
