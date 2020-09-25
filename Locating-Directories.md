@@ -16,3 +16,32 @@ Now lets run GoBuster with a wordlist: **gobuster dir -u http://<ip>:3333 -w <wo
 * -p <x>	Proxy to use for requests
 * -c <http cookies>	Specify a cookie for simulating your auth
 
+
+### WFUZZ
+
+**Below is shown an example of wfuzz looking for common directories:**
+
+`wfuzz -w wordlist/general/common.txt http://testphp.vulnweb.com/FUZZ`
+
+**Below is shown an example of wfuzz looking for common files:**
+
+`wfuzz -w wordlist/general/common.txt http://testphp.vulnweb.com/FUZZ.php`
+
+
+**Fuzzing Parameters In URLs**
+
+**[SecLists For LFI](https://github.com/danielmiessler/SecLists)**
+
+You often want to fuzz some sort of data in the URL’s query string, this can be achieved by specifying the FUZZ keyword in the URL after a question mark:
+
+`wfuzz -z range,0-10 --hl 97 http://testphp.vulnweb.com/listproducts.php?cat=FUZZ`
+
+
+**Recursion**
+
+The -R switch can be used to specify a payload recursion’s depth. For example, if you want to search for existing directories and then fuzz within these directories again using the same payload you can use the following command:
+
+`wfuzz -z list,"admin-CVS-cgi\-bin"  -R1 http://testphp.vulnweb.com/FUZZ`
+
+
+
