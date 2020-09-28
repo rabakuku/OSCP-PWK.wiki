@@ -22,6 +22,11 @@ Now lets run GoBuster with a wordlist:
 * -c <http cookies>	Specify a cookie for simulating your auth
 
 
+
+### Dirb
+
+**dirb http://192.168.1.224/ /usr/share/wordlists/dirb/common.txt**
+
 ### WFUZZ
 
 **Below is shown an example of wfuzz looking for common directories:**
