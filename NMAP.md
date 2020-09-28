@@ -1,6 +1,7 @@
 ## NMAP
 
 **nmap -sV -O -F --version-light 10.10.10.3**
+
 **nmap -A -v 10.10.10.3**
 
 
