@@ -6,7 +6,12 @@ Download GoBuster [here](https://github.com/OJ/gobuster), or if you're on Kali L
 
 If you are using Kali Linux you can find many wordlists under /usr/share/wordlists.
 
-Now lets run GoBuster with a wordlist: **gobuster dir -u http://<ip>:3333 -w <word list location>**
+Now lets run GoBuster with a wordlist: 
+
+**gobuster dir -u http://<ip>:3333 -w <word list location>**
+
+**gobuster -e -u http://192.168.0.155/ -w /usr/share/wordlists/dirb/common.txt -x .php**
+
 
 **GoBuster flag	Description**
 * -e	Print the full URLs in your console
