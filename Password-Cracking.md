@@ -1,6 +1,6 @@
 ### Cracking Shadow Passwords
 
-hashcat -m 500 -a 0 -o cracked.txt hashes.txt /usr/share/wordlists/sqlmap.txt -O
+`hashcat -m 500 -a 0 -o cracked.txt hashes.txt /usr/share/wordlists/sqlmap.txt -O`
 * Cracked.txt is the output
 * hashes.txt is the hashes from the shadow file
 
