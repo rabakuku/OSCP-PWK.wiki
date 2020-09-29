@@ -1,3 +1,10 @@
+### Cracking Shadow Passwords
+
+hashcat -m 500 -a 0 -o cracked.txt hashes.txt /usr/share/wordlists/sqlmap.txt -O
+* Cracked.txt is the output
+* hashes.txt is the hashes from the shadow file
+
+
 ### Cracking Password with Wordpress
 * https://medium.com/bugbountywriteup/pwning-wordpress-passwords-2caf12216956
 * https://vulp3cula.gitbook.io/hackers-grimoire/exploitation/password-cracking
