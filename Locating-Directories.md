@@ -10,7 +10,7 @@ Now lets run GoBuster with a wordlist:
 
 **gobuster dir -u http://<ip>:3333 -w <word list location>**
 
-**gobuster -e -u http://192.168.0.155/ -w /usr/share/wordlists/dirb/common.txt -x .php**
+**gobuster -e -u http://192.168.0.155/ -w /usr/share/wordlists/dirb/common.txt -x .php .txt .zip**
 
 
 **GoBuster flag	Description**
