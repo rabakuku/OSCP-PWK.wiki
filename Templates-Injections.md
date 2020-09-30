@@ -18,3 +18,7 @@ https://github.com/epinna/tplmap
 
 ### PayloadsAllTheThings/Server Side Template Injection/
 https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Template%20Injection#basic-injection
+
+### Fuzz with Burp Intruder
+
+https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Intruder/ssti.fuzz
