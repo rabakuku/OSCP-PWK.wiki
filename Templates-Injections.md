@@ -14,3 +14,7 @@ Hello 49!
 Tplmap assists the exploitation of Code Injection and Server-Side Template Injection vulnerabilities with a number of sandbox escape techniques to get access to the underlying operating system.
 
 https://github.com/epinna/tplmap
+
+
+### PayloadsAllTheThings/Server Side Template Injection/
+https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Template%20Injection#basic-injection
