@@ -1,0 +1,9 @@
+From a black box testing perspective, 
+the page reflects the value similarly to a XSS vulnerability, 
+but also computes basic operation at runtime disclosing its SSTI nature.
+
+$ curl -g 'http://www.target.com/page?name=John'
+Hello John!
+
+$ curl -g 'http://www.target.com/page?name={{7*7}}'
+Hello 49!
