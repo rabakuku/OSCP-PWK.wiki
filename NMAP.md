@@ -4,6 +4,9 @@
 
 **nmap -A -v 10.10.10.3**
 
+**nmap -A -p- --script vuln 10.10.10.3**
+
+
 
 
 nmap is an free, open-source and powerful tool used to discover hosts and services on a computer network. In our example, we are using nmap to scan this machine to identify all services that are running on a particular port. nmap has many capabilities, below is a table summarising some of the functionality it provides.
