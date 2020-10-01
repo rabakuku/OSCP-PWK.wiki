@@ -11,3 +11,4 @@ https://liodeus.github.io/2020/08/11/bufferOverflow.html
 8. **ROOT!!!**
 
 ## Spiking
+1. Turn off Windows Real-Time Protection > Under Virus & Threat Protection Settings
