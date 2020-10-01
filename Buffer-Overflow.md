@@ -9,3 +9,5 @@ https://liodeus.github.io/2020/08/11/bufferOverflow.html
 6. **Finding the right module**
 7. **Generating Shellcode**
 8. **ROOT!!!**
+
+## Spiking
