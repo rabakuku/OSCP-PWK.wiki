@@ -35,7 +35,7 @@ Now lets run GoBuster with a wordlist:
 
 **Below is shown an example of wfuzz looking for common files:**
 
-`wfuzz -w wordlist/general/common.txt http://testphp.vulnweb.com/FUZZ.php`
+`wfuzz -w wordlist/general/common.txt -Z --hc 404 http://testphp.vulnweb.com/FUZZ.php`
 
 
 **Fuzzing Parameters In URLs**
