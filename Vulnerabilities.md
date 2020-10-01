@@ -47,6 +47,10 @@ Connect to client without user name or password:
 
 ### NMAP SMB SCRIPTS
 
+**Enum4linux**
+
+Enum4linux is a tool for enumerating information from Windows and Samba systems. It attempts to offer similar functionality to enum.exe formerly available from www.bindview.com. It is written in Perl and is basically a wrapper around the Samba tools smbclient, rpclient, net and nmblookup. `enum4linux -U -o 192.168.1.200` https://tools.kali.org/information-gathering/enum4linux
+
 **SMB Users and share Scan**
 
 ``nmap -p 445 -vv --script=smb-enum-shares.nse,smb-enum-users.nse ip``
