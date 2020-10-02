@@ -1,3 +1,6 @@
+## SQL Running as Root
+https://github.com/rabakuku/OSCP-PWK/blob/master/Priv%20Escalation/SQL.txt
+
 ## Path Variable
 https://www.hackingarticles.in/linux-privilege-escalation-using-path-variable/
 
