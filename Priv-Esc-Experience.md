@@ -1,3 +1,6 @@
+## Path Variable
+https://www.hackingarticles.in/linux-privilege-escalation-using-path-variable/
+
 ## I have rooted Boxes with the following:
 /bin/systemctl <-- SUID
 
