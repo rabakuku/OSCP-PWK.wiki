@@ -1,3 +1,7 @@
+### Cracking Password with WPScan
+
+`wpscan --url http://blog.thm -P /usr/share/wordlists/rockyou.txt -U username.txt -t 75`
+
 ### Cracking Shadow Passwords
 
 `hashcat -m 500 -a 0 -o cracked.txt hashes.txt /usr/share/wordlists/sqlmap.txt -O`
