@@ -1,3 +1,7 @@
+### Enumerating usernames
+`wpscan --url https://target.tld/ --enumerate u`
+
+
 ### GoBuster
 
 GoBuster is a tool used to brute-force URIs (directories and files), DNS subdomains and virtual host names. For this machine, we will focus on using it to brute-force directories.
