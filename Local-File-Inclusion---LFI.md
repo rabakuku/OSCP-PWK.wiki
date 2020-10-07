@@ -1,3 +1,10 @@
+## Tomcat LFI
+
+``../../../../../usr/share/tomcat9/etc/tomcat-users.xml``
+
+https://www.geeksforgeeks.org/tabby-hack-the-box-walkthrough-for-user-flag/
+
+
 Credits: https://chryzsh.gitbooks.io/pentestbook/content/local_file_inclusion.html
 
 **Better List than this:** https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/File%20Inclusion
