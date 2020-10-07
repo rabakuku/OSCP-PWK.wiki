@@ -26,6 +26,10 @@ Download and five it `chmod 755` to the following exploit:
 
 ## SMB SAMBA
 
+### SAM VULN NMAP
+`ls /usr/share/nmap/scripts/ | grep "smb-vuln"`
+
+
 ### SAMBA 3.0.20 Manual Exploit
 
 `nmap -T4 -sS -sC -Pn -A --script smb-vuln* ip`
