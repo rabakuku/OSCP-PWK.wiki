@@ -1,3 +1,8 @@
+### Crack Zipfiles
+[fcrackzip download](https://www.geeksforgeeks.org/recover-password-password-protected-zip-file/)
+
+`fcrackzip -v -D -u -p /usr/share/dict/words secret.zip`
+
 ### Cracking Password with WPScan
 
 `wpscan --url http://blog.thm -P /usr/share/wordlists/rockyou.txt -U username.txt -t 75`
