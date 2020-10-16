@@ -1,3 +1,8 @@
+## FTP ENUM
+
+nmap -p 21 --script=ftp* -oN ftpnmap.txt $TARGET
+
+
 ## HeartBleed
 
 ### How to find it?
